@@ -7,7 +7,7 @@ This project predicts used car selling price based on year, fuel, km driven, etc
 
 Result
 - Model: Linear Regression
-- R2 Score: 0.XX (tujha score tak)
+- R2 Score: 0.956184138160319
 
 How to run
 pip install pandas scikit-learn
