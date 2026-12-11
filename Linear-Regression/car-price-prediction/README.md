@@ -11,5 +11,5 @@ Result
 - R2 Score: 0.956184138160319
 
 How to run     
-pip install pandas scikit-learn
+pip install pandas scikit-learn 
 python car_price.py
