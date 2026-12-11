@@ -2,7 +2,7 @@
 
  # House Price Prediction
 
-Predict house prices using Linear Regression.
+Predict house prices using Linear Regression. 
 
 ## Dataset
 4600 houses, 18 columns. 
@@ -16,4 +16,4 @@ Features: bedrooms, bathrooms, sqft_living, floors, condition, yr_built, etc.
 
 ## How to Run
 pip install pandas  
-jupyter notebook House_Price_Prediction.ipynb
+jupyter notebook House_Price_Prediction.ipynb 
