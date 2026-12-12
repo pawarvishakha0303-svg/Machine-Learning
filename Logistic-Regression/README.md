@@ -21,7 +21,6 @@ If probability is less than 0.5 - Result is 0 (NO)
 5. Types:
 a) Binary - Only 2 options. Example: Pass / Fail
 b) Multi-Class - More than 2 options. Example: Red / Blue / Green
-
 6. Uses:
 - Email Spam Detection
 - Disease Prediction
@@ -30,6 +29,4 @@ b) Multi-Class - More than 2 options. Example: Red / Blue / Green
 7. Advantages:
 Simple, Fast, Works well on small datasets.
 
----
 
-Hii taku ka GitHub la?
