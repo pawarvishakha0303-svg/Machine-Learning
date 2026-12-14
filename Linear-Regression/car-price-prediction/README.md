@@ -4,7 +4,7 @@ Dataset: CarDekho
 Model: Linear Regression
 Tools: Python, Pandas, Scikit-learn
 
-This project predicts used car selling price based on model,year, fuel, km driven, etc.
+This project predicts used car selling price based on model,year, fuel, km driven, etc. 
 
 Result
 - Model: Linear Regression
