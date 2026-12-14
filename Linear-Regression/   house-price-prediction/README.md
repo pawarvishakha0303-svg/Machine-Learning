@@ -8,7 +8,7 @@ Predict house prices using Linear Regression.
 4600 houses, 18 columns.   
 Target: price. 
 Features: bedrooms, bathrooms, sqft_living, floors, condition, yr_built, etc.
-
+ 
 ## Model
 - Algorithm: Linear Regression
 - Split: 80% train / 20% test    
