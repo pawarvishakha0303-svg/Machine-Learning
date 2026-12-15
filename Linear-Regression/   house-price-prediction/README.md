@@ -15,6 +15,6 @@ Features: bedrooms, bathrooms, sqft_living, floors, condition, yr_built, etc.
 - Libraries: Pandas, Scikit-learn
 
 ## How to Run
-pip install pandas     
+pip install pandas      
 jupyter notebook House_Price_Prediction.ipynb  
     
