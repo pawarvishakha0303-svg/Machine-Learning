@@ -10,7 +10,7 @@ Target: price.
 Features: bedrooms, bathrooms, sqft_living, floors, condition, yr_built, etc.
  
 ## Model
-- Algorithm: Linear Regression
+- Algorithm: Linear Regression 
 - Split: 80% train / 20% test    
 - Libraries: Pandas, Scikit-learn
 
