@@ -11,7 +11,7 @@ It covers the complete ML workflow: Data Loading → EDA → Train-Test Split �
 📂 Dataset
 - File: Salary_Data.csv
 - Rows:30
-- Columns:
+- Columns: 
     - YearsExperience - Input Feature (X)
     - Salary- Target Variable (y)
 
