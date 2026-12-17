@@ -40,4 +40,4 @@ Model predicts salary with an average error of ~₹6,286, which is good for this
 ▶️ How to Run
 bash
 pip install pandas numpy matplotlib scikit-learn
-jupyter notebook
+jupyter notebook 
