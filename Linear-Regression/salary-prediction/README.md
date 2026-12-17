@@ -4,7 +4,7 @@ Salary Prediction
 Predict employee salary based on Years of Experience using Simple Linear Regression.
 
  📌 Project Overview
-This project builds a Machine Learning model that predicts **Salary** from **YearsExperience**.
+This project builds a Machine Learning model that predicts Salary from YearsExperience.
 
 It covers the complete ML workflow: Data Loading → EDA → Train-Test Split → Model Training → Prediction → Evaluation.
 
