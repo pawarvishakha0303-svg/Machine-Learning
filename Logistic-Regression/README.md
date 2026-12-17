@@ -14,7 +14,7 @@ Logistic Regression uses the Sigmoid Function. It converts any value into a rang
 
 Formula: 1 / (1 + e^-z)
  
-4. Threshold:
+4. Threshold: 
 If probability is greater than 0.5 - Result is 1 (YES)
 If probability is less than 0.5 - Result is 0 (NO)
 
