@@ -13,7 +13,7 @@ Logistic Regression - Predicts a Category. Example: Pass / Fail, Spam / Not Spam
 Logistic Regression uses the Sigmoid Function. It converts any value into a range between 0 and 1. The graph looks like an S-shape curve.
 
 Formula: 1 / (1 + e^-z)
-
+ 
 4. Threshold:
 If probability is greater than 0.5 - Result is 1 (YES)
 If probability is less than 0.5 - Result is 0 (NO)
