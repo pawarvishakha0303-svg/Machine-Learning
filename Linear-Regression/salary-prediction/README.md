@@ -18,7 +18,7 @@ It covers the complete ML workflow: Data Loading → EDA → Train-Test Split �
 🛠️ Tech Stack
 - Python
 - Pandas
-- NumPy
+- NumPy  
 - Matplotlib
 - Scikit-Learn
 
