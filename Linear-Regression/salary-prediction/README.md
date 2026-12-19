@@ -1,7 +1,7 @@
 Salary Prediction
 💰 Salary Prediction using Linear Regression
 
-Predict employee salary based on Years of Experience using Simple Linear Regression.
+Predict employee salary based on Years of Experience using Simple Linear Regression.  
 
  📌 Project Overview
 This project builds a Machine Learning model that predicts Salary from YearsExperience.
