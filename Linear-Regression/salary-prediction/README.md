@@ -16,7 +16,7 @@ It covers the complete ML workflow: Data Loading → EDA → Train-Test Split �
     - Salary- Target Variable (y)
 
 🛠️ Tech Stack
-- Python
+- Python  
 - Pandas   
 - NumPy  
 - Matplotlib
