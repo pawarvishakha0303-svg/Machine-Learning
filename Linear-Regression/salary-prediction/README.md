@@ -24,7 +24,7 @@ It covers the complete ML workflow: Data Loading → EDA → Train-Test Split �
 
  ⚙️ Steps Followed
 1. Loaded dataset using Pandas
-2. Checked data with head(), info(), describe()
+2. Checked data with head(), info(), describe() 
 3. Checked for null values - No missing values  
 4. Split data: X = YearsExperience, y = Salary
 5. Train-Test Split: 80% Train (24 rows) / 20% Test (6 rows)
