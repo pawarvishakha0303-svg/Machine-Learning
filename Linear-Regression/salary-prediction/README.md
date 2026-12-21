@@ -33,7 +33,7 @@ It covers the complete ML workflow: Data Loading → EDA → Train-Test Split �
 
  📊 Results
 - MAE: 6286.45
-- RMSE: 7059.04
+- RMSE: 7059.04  
 
 Model predicts salary with an average error of ~₹6,286, which is good for this small dataset.
 
