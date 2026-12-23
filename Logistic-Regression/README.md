@@ -28,5 +28,5 @@ b) Multi-Class - More than 2 options. Example: Red / Blue / Green
 
 7. Advantages:
 Simple, Fast, Works well on small datasets.
-
+   
 
