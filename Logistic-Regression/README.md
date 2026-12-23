@@ -6,7 +6,7 @@ Logistic Regression -
 Logistic Regression is a Supervised Machine Learning algorithm. It is used to predict categorical outcomes like YES / NO, 0 / 1, Pass / Fail.
 
 2. Linear vs Logistic:
-Linear Regression - Predicts a Number. Example: Marks, Salary
+Linear Regression - Predicts a Number. Example: Marks, Salary 
 Logistic Regression - Predicts a Category. Example: Pass / Fail, Spam / Not Spam
 
 3. Sigmoid Function:
