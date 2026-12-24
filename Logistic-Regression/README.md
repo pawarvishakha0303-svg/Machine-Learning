@@ -23,7 +23,7 @@ a) Binary - Only 2 options. Example: Pass / Fail
 b) Multi-Class - More than 2 options. Example: Red / Blue / Green
 6. Uses:
 - Email Spam Detection
-- Disease Prediction
+- Disease Prediction 
 - Customer will Buy or Not
 
 7. Advantages:
