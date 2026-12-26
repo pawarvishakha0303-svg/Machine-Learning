@@ -9,7 +9,7 @@ This project builds a Machine Learning model that predicts Salary from YearsExpe
 It covers the complete ML workflow: Data Loading → EDA → Train-Test Split → Model Training → Prediction → Evaluation.
 
 📂 Dataset
-- File: Salary_Data.csv
+- File: Salary_Data.csv  
 - Rows:30
 - Columns:   
     - YearsExperience - Input Feature (X)
