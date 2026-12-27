@@ -13,7 +13,7 @@ It covers the complete ML workflow: Data Loading → EDA → Train-Test Split �
 - Rows:30
 - Columns:   
     - YearsExperience - Input Feature (X)  
-    - Salary- Target Variable (y)
+    - Salary- Target Variable (y) 
 
 🛠️ Tech Stack
 - Python    
