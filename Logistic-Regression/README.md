@@ -27,6 +27,6 @@ b) Multi-Class - More than 2 options. Example: Red / Blue / Green
 - Customer will Buy or Not
 
 7. Advantages:
-Simple, Fast, Works well on small datasets.
+Simple, Fast, Works well on small datasets. 
    
 
