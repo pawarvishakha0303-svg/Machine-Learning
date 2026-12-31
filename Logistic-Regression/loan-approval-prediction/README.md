@@ -18,7 +18,7 @@ Python, Pandas, NumPy, Scikit-learn, Jupyter Notebook
 5. Trained Logistic Regression model
 
 ## Model
-Logistic Regression
+Logistic Regression 
 
 ## Evaluation
 Accuracy, Precision, Recall, F1 Score, Confusion Matrix
