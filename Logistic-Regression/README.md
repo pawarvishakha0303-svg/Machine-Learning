@@ -3,7 +3,7 @@
 Logistic Regression - 
 
 1. Definition:
-Logistic Regression is a Supervised Machine Learning algorithm. It is used to predict categorical outcomes like YES / NO, 0 / 1, Pass / Fail.
+Logistic Regression is a Supervised Machine Learning algorithm. It is used to predict categorical outcomes like YES / NO, 0 / 1, Pass / Fail. 
  
 2. Linear vs Logistic:
 Linear Regression - Predicts a Number. Example: Marks, Salary  
