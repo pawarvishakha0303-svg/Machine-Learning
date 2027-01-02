@@ -7,7 +7,7 @@ Logistic Regression is a Supervised Machine Learning algorithm. It is used to pr
  
 2. Linear vs Logistic:
 Linear Regression - Predicts a Number. Example: Marks, Salary  
-Logistic Regression - Predicts a Category. Example: Pass / Fail, Spam / Not Spam 
+Logistic Regression - Predicts a Category. Example: Pass / Fail, Spam / Not Spam  
  
 3. Sigmoid Function:
 Logistic Regression uses the Sigmoid Function. It converts any value into a range between 0 and 1. The graph looks like an S-shape curve.
